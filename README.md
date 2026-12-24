@@ -6,6 +6,8 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_2.5_Flash-Optional-4285F4?style=flat-square&logo=google&logoColor=white)
 
+**Live Demo:** **[https://repolens-esov.onrender.com](https://repolens-esov.onrender.com)**
+
 **RepoLens** is a full-stack developer workbench that ingests any public GitHub repository or Pull Request, builds a **Hybrid RAG index (BM25 + TF-IDF Cosine Vector Search with Reciprocal Rank Fusion)**, and runs a **Multi-Agent Code Review Pipeline** with live Server-Sent Events (SSE) telemetry.
 
 ---
