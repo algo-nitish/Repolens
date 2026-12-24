@@ -70,7 +70,7 @@ export interface RagAnswer {
 
 export interface TestSuiteResult {
   filePath: string;
-  framework: 'vitest' | 'jest' | 'pytest';
+  framework: 'vitest' | 'jest' | 'pytest' | 'junit5' | 'go-test' | 'cargo-test';
   testFileName: string;
   code: string;
   testCases: { name: string; type: 'happy-path' | 'edge-case' | 'security' }[];
